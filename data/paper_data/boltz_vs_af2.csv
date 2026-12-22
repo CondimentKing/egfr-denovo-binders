@@ -1,0 +1,12 @@
+design,af2_i_pTM,boltz_iptm,drop,boltz_ptm,boltz_plddt,boltz_iplddt,boltz_ipae_A,af2_SC,verdict
+l99_s833091_mpnn4,0.8,0.936,-0.136,0.959,0.961,0.958,3.41,0.66,CONSENSUS - both models agree
+l87_s777189_mpnn13,0.78,0.935,-0.155,0.958,0.965,0.966,3.56,0.62,CONSENSUS - both models agree
+l98_s25684_mpnn7,0.82,0.934,-0.114,0.958,0.95,0.949,3.54,0.6,CONSENSUS - both models agree
+l99_s833091_mpnn3,0.7,0.927,-0.227,0.952,0.947,0.938,3.81,0.62,CONSENSUS - both models agree
+l106_s803700_mpnn5,0.68,0.922,-0.242,0.955,0.965,0.964,3.7,0.63,CONSENSUS - both models agree
+l95_s246701_mpnn7,0.72,0.916,-0.196,0.954,0.933,0.916,3.62,0.62,CONSENSUS - both models agree
+l95_s246701_mpnn6,0.73,0.913,-0.183,0.951,0.944,0.939,3.75,0.63,CONSENSUS - both models agree
+l89_s256695_mpnn2,0.79,0.898,-0.108,0.946,0.945,0.938,4.18,0.6,CONSENSUS - both models agree
+l87_s777189_mpnn6,0.74,0.887,-0.147,0.944,0.956,0.946,4.06,0.6,CONSENSUS - both models agree
+l106_s803700_mpnn6,0.73,0.885,-0.155,0.941,0.94,0.926,4.41,0.65,CONSENSUS - both models agree
+l89_s256695_mpnn8,0.73,0.695,0.035,0.875,0.932,0.911,8.46,0.67,CONSENSUS - both models agree
