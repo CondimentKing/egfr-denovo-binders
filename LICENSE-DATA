@@ -1,3 +1,5 @@
+Copyright (c) 2026 Zakaria Aissous, Kent Do Ha, Eric Tran
+
 The data, sequences and settings files in this repository — specifically the
 contents of `data/`, `sequences/`, `settings/` and `structures/` — are
 licensed under the Creative Commons Attribution 4.0 International licence
@@ -5,6 +7,11 @@ licensed under the Creative Commons Attribution 4.0 International licence
 
 You are free to share and adapt this material for any purpose, including
 commercially, provided you give appropriate credit.
+
+Please attribute as:
+
+  Zakaria Aissous, Kent Do Ha, Eric Tran. De novo protein binders targeting EGFR domain III (2026).
+  https://github.com/CondimentKing/egfr-denovo-binders
 
 Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
 Summary: https://creativecommons.org/licenses/by/4.0/
