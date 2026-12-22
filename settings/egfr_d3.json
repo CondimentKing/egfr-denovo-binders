@@ -1,0 +1,9 @@
+{
+  "design_path": "/content/drive/MyDrive/EGFR_binders/designs_hardtarget/",
+  "binder_name": "egfr_d3",
+  "starting_pdb": "/content/drive/MyDrive/EGFR_binders/egfr_domainIII.pdb",
+  "chains": "A",
+  "target_hotspot_residues": "A384,A409,A412,A417,A467",
+  "lengths": [80, 110],
+  "number_of_final_designs": 40
+}
