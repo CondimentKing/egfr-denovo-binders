@@ -94,7 +94,7 @@ distribution files with the campaign-level overrides noted above.
 ## Citation
 
 > Aissous, Z., Ha, K., Tran, E. De novo protein binders targeting EGFR domain III.
-> bioRxiv (2026). doi: [pending]
+> Manuscript in preparation for bioRvix
 
 ## Disclosure
 
@@ -102,4 +102,4 @@ AI assistance in this project, regarding the code used in Google Colab
 
 ## Contact
 
-[Zakaria Aissous] — [aissouszakaria@gmail.com]
+Zakaria Aissous — aissouszakaria@gmail.com
